@@ -1,6 +1,6 @@
 # Living dex de Boundless Black 2
 
-App web para completar la living dex de Pokémon Boundless Black 2. Cargas tu archivo de guardado y ves el equipo, las 40 cajas, la Pokédex, los repetidos y cómo conseguir cada Pokémon que te falta.
+App web para completar la living dex de Pokémon Boundless Black 2. Cargas tu archivo de guardado y ves el equipo, las 40 cajas, la Pokédex, los repetidos y cómo conseguir cada Pokémon que te falta. Tiene diez temas de color.
 
 La partida se lee en tu propio navegador: no se modifica ni se envía a ningún sitio.
 
@@ -27,7 +27,7 @@ Archivos de guardado de 1 MB en formato `.sav`, `.dsv` o `.srm`. No sirven los g
 - Boundless Black 2 y su documentación: [magickappy](https://github.com/magickappy/boundless-black-2).
 - Formato de guardado y tablas: [bb2-save-editor](https://github.com/sofianeelhor/bb2-save-editor) (GPL-3.0), [BB2-Standalone-Save-Editor](https://github.com/Landeel/BB2-Standalone-Save-Editor) y [Boundless-Black-2-PKHeX](https://github.com/Volcano08/Boundless-Black-2-PKHeX).
 - Nombres en español: PKHeX (GPL-3.0).
-- Dibujos y descripciones: [PokéAPI](https://pokeapi.co).
-- Tipografías Barlow y Barlow Condensed, de Jeremy Tribby, con licencia SIL Open Font 1.1.
+- Dibujos, gritos, descripciones, alturas y pesos: [PokéAPI](https://pokeapi.co).
+- Tipografías Barlow y Barlow Condensed, de Jeremy Tribby, y Chakra Petch, de Cadson Demak, con licencia SIL Open Font 1.1.
 
 Proyecto de fans, sin relación con Nintendo, Game Freak ni The Pokémon Company. Código con licencia GPL-3.0 (archivo `LICENSE`).
