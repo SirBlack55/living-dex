@@ -1,6 +1,6 @@
 # Living dex de Boundless Black 2
 
-App web para completar la living dex de Pokémon Boundless Black 2. Cargas tu archivo de guardado y ves el equipo, las 40 cajas, la Pokédex, los repetidos y cómo conseguir cada Pokémon que te falta. Tiene diez temas de color.
+App web para completar la living dex de Pokémon Boundless Black 2. Cargas tu archivo de guardado y ves el equipo, las 40 cajas, la Pokédex, los repetidos y cómo conseguir cada Pokémon que te falta. Tiene buscador por nombre o número y diez temas de color.
 
 La partida se lee en tu propio navegador: no se modifica ni se envía a ningún sitio.
 
